@@ -86,6 +86,10 @@ export function WorkshopOrdersPage() {
           ← Volver
         </Button>
 
+        <Button size="small" onClick={() => nav("/taller")}>
+          ← Volverjajajajaja
+        </Button>
+
         <Typography variant="h6" fontWeight={800}>
           Taller — Órdenes
         </Typography>

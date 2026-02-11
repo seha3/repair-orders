@@ -89,6 +89,8 @@ export function ClientOrderDetailPage() {
               </Typography>
 
               <Divider sx={{ my: 1 }} />
+              <Divider sx={{ my: 1 }} />
+              <Divider sx={{ my: 1 }} />
 
               <Stack direction={{ xs: "column", sm: "row" }} spacing={2}>
                 <Box>
